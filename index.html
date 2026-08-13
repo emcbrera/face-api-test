@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba face-api.js</title>
+  <style>
+    .contenedor {
+      position: relative;
+      width: 600px;
+    }
+    img, canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Prueba face-api.js</h1>
+
+  <div class="contenedor">
+    <img id="miImagen" src="img/foto-4.jpg" width="600" />
+    <canvas id="miCanvas" width="600" height="600"></canvas>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
